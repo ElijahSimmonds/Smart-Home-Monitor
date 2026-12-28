@@ -1,7 +1,7 @@
 # Smart Home Monitor
 
 An Arduino Uno room monitor that shows date, time, temperature, humidity and air quality on a 16x2 LCD, with LED and buzzer alerts.
-
+ 
 ## Demo
 ![My Smart Home Monitor](images/demo.jpg)
 
@@ -15,7 +15,7 @@ An Arduino Uno room monitor that shows date, time, temperature, humidity and air
 - Three-button menu: set clock, toggle alarms, check sensors, play Jingle Bells
 
 ## Parts
-Arduino Uno, 16x2 LCD (no I2C backpack), contrast potentiometer, DHT11 module, MQ135, DS1307 RTC, buzzer, 3 LEDs, 3 push buttons, resistors, breadboard, jumper wires
+Arduino Uno, 16x2 LCD (no I2C backpack), contrast potentiometer, DHT11 module, MQ135, DS1307 RTC, buzzer, 3 LEDs, 3 push buttons, resistors, breadboard, male-to-male and male-to-female jumper wires 
 
 ## Wiring
 | Part | Arduino pin |
