@@ -36,7 +36,7 @@ LCD: VDD to 5V, VSS and RW to GND, V0 to the potentiometer's middle pin, backlig
 3. Upload `smart_home_monitor/smart_home_monitor.ino`.
 
 ## Alert levels
-| | Yellow | Red |
+| Type | Yellow | Red |
 |---|---|---|
 | Temperature | 80 F | 85 F |
 | MQ135 raw reading | 370 | 470 |
