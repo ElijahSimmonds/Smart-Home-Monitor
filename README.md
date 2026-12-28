@@ -45,10 +45,12 @@ LCD: VDD to 5V, VSS and RW to GND, V0 to the potentiometer's middle pin, backlig
 The MQ135 values are uncalibrated raw readings. This is a learning project, not a smoke, gas or carbon monoxide alarm.
 
 ## How it works
-_Write 2 or 3 sentences in your own words._
+The Arduino uses the DHT11 to measure temperature and humidity, and the MQ135 to pick up gases in the air. The LEDs react to the conditions in your room, and if the air quality or temperature reaches a certain threshold, the red LED comes on and the buzzer sounds an alarm.
 
 ## What I learned
-_Hardest problem, how you fixed it, what you would improve._
+I learned how to wire an LCD screen, MQ135, DHT11 and real-time clock (RTC). I also learned how the Arduino gets data from each module, how the 5V and ground rails on a breadboard work, and how current flows through my project.
+
+One problem I solved was that my LCD screen turned on but didn't display any text. I learned that the wiring has to match the pin order in the code (pins 2 through 7 in my project), and that the potentiometer, which controls the screen's contrast, has to be adjusted properly.
 
 ## AI assistance
 I built and tested the hardware and decided how it should work. Much of the code was written with AI assistance.
