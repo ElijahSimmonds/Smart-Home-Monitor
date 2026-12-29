@@ -3,7 +3,7 @@
 An Arduino Uno room monitor that shows date, time, temperature, humidity and air quality on a 16x2 LCD, with LED and buzzer alerts.
  
 ## Demo
-![My Smart Home Monitor](demo.jpeg)
+![My Smart Home Monitor](IMG_7510.jpeg)
 
 [Watch the video](https://www.youtube.com/watch?v=EfMme26Me_o&authuser=1)
 
